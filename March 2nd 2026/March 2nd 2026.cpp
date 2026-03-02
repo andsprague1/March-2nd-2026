@@ -13,60 +13,29 @@ enum color
 
 int main()
 {
-    std::cout << "Do you have Armor?";
-    std::string answer;
+    std::cout << "How much radiation is in the room dude?";
+    int curies, minutes;
+    cin >> curies;
 
-    bool armored = false, weaponed= false;
+    cout << "how long were you exposed?";
 
-    std::cin >> answer;
-    if (answer == "Yes")
+    cin >> minutes;
+    if (curies > 20 && minutes > 10
+        ||curies>50&&minutes >2
+        ||curies>5 && minutes > 100)
     {
-        armored = true;
-    }
-    std::cout << "Do you have a weapon>?";
-    std::cin >> answer;
-    if (answer == "Yes")
-    {
-        weaponed = true;
-    }
-    //Imagine I do a bunch of stuff in here
-    //Woo We're coding quests
-    //I bet you could make a game with only if else statements
-
-    //To win they must have both weapons AND armor
-
-    if (weaponed)
-    {
-        if (armored)
-        {
-            cout << "You win\n";
-        }
+        cout << "I'm not expert but that may be a lot";
+        //Danger zone, he may died
+        //A goner
     }
 
-    if (weaponed && armored)
-    {
-        cout << "You win\n";
-    }
+    int temp = 200;
 
-    //to survive they must be weaponed OR armored
-    if (weaponed)
+    if ((temp > 100) && temp  < 20)
     {
-        cout << "You survive\n";
+        cout << "DANGERS ZORNE";
     }
-    else if (armored)
-    {
-        cout << "You survive\n";
-    }
-
-    if((weaponed || armored ))
-    {
-        cout << "You survive\n";
-    }
-    else
-    {
-        cout << "You do not survive";
-    }
-
+    
 
 
     return 0;
